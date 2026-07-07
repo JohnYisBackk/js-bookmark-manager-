@@ -8,7 +8,7 @@ Bookmark Manager PRO allows you to save, organize and quickly access your favori
 
 ## 🚀 Live Demo
 
-👉 **Live Demo:** 
+👉 **Live Demo:**  https://johnyisbackk.github.io/js-bookmark-manager-/
 
 ---
 
